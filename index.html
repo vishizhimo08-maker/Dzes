@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Love ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  background-color: #ffe6f0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+h1 { color: #ff4d88; }
+img {
+  width: 80%;
+  max-width: 300px;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+button {
+  background-color: #ff66a3;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 20px;
+  font-size: 16px;
+}
+button:hover { background-color: #ff3385; }
+.hidden { display: none; }
+</style>
+</head>
+<body>
+<h1>Hi [Pookiengu] 💕</h1>
+<p>I made this just for you.</p>
+<img src="https://picsum.photos/300" alt="Cute photo">
+<p>Do you love me? 🥺</p>
+<button onclick="showMessage()">Yes ❤️</button>
+<p id="message" class="hidden">I love you more than anything 💖</p>
+<script>
+function showMessage() {
+  document.getElementById("message").classList.remove("hidden");
+}
+</script>
+</body>
+</html>
